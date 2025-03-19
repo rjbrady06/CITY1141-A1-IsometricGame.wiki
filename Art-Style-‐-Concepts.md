@@ -9,6 +9,7 @@ This is an isometric roguelike called Hades(2020) which is created by the studio
 
 
 ![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/ss_0813f92720c59a5d21ed2d3291b8156bb4cb0fc8.1920x1080.jpg?t=1727256511)
+Disco Elysium (2019) is another game that really caught my eye because of the realistic yet stylistic design of the characters and environments. For instance, the characters have a very cartoonish build to them, but the environment has a realistic look to them. The main thing that separates the two is the splotchy paint look that they've added to the world to add some more contrast and character. This game brings a lot of stylistic choices to the table and 
 
 
 
@@ -17,5 +18,4 @@ This is an isometric roguelike called Hades(2020) which is created by the studio
 
 
 
-
-![](https://www.gamingonlinux.com/uploads/articles/tagline_images/2142596447id23054gol.jpg)
+![asda](https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/2ff20443-027e-462a-8528-1089efe112c2/baldurs-gate-3-ss.jpg)
