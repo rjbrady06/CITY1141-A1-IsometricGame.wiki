@@ -8,5 +8,6 @@ The game that I will be making is going to be an orthographic roguelike similar 
 What the game will have in the end:
 * Working movement system
 * A functional combat system
-* Small bits of Dialogue
-* A boss system with a health bar
+* Enemy Movement
+
+
