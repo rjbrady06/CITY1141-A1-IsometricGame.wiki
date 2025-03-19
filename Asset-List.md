@@ -7,6 +7,9 @@ https://poly.pizza/bundle/Medieval-Village-Pack-NsHhjhlrfY
 https://poly.pizza/m/I1gTjmuK2m
 ![Screenshot 2025-03-19 190529](https://github.com/user-attachments/assets/e6093663-b355-4d38-860c-7fd536f7f07c)
 
+https://poly.pizza/m/7pn3R6hPvE
+![Screenshot 2025-03-19 191729](https://github.com/user-attachments/assets/f4ce468a-7e0e-4e55-8c15-f3afd77a7fb0)
+
 https://assetstore.unity.com/packages/3d/environments/lowpoly-environment-nature-free-medieval-fantasy-series-187052 
 ![](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/97d9241f-aaa8-4563-bbc1-5bb30614bcb6.webp)
 
