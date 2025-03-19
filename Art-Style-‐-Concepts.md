@@ -19,4 +19,8 @@ Disco Elysium (2019) is another game that really caught my eye because of the re
 
 
 ![](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/ss_2490b41f50ccd83642942c0e51e28325d804a4e0.1920x1080.jpg?t=1741724183)
-The last Rogue-Like that I have played that has given me a lot of ideas for my game is Cult of the Lamb with its cartoon style and cute style 
+The last Rogue-Like that I have played that has given me a lot of ideas for my game is Cult of the Lamb(2022) with its cartoon style and cute style choices with the world and characters. The game is 2.5D which means that it is 2D assets used in a 3D world which is what I was thinking of doing first, but then realised that it would be a lot harder doing that, so I am sticking to 3D all the way through the game.
+
+
+
+These three games are the only Rouge-Like games that I have played and that I have been able to gain some research for in terms of making an isometric game. They all use pretty much the same camera angle with some differences in the rotation, but they also have similar gameplay mechanics except the movement mechanics and combat. The two games that are similar in that sense are Hades and Cult of the Lamb
