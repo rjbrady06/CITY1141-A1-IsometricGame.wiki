@@ -28,3 +28,14 @@
 ## Interaction ##
 
 ## Enemy ##
+The enemy AI starts by getting references to the player, its navigation agent, and animator. It constantly checks if the player is within its sight range or attack range. Based on these checks, the enemy can patrol, chase, or attack.
+
+If the player is not in sight or attack range, the enemy randomly picks a point to patrol within a set range. It moves toward this point until it reaches it, then picks a new one.
+
+If the player is in sight range but not close enough to attack, the enemy stops patrolling and chases the player, trying to get closer.
+
+If the player is close enough to attack, the enemy stops moving and faces the player. It triggers an attack animation and tries to attack if it's not on cooldown. The attack is simulated by creating a weapon object and applying forces to it.
+
+The enemy has health points, and if it takes damage, its health decreases. If its health reaches zero, it triggers a destruction sequence and disappears from the game. When taking damage, it also plays a damage animation.
+
+To help with debugging, the enemy's sight and attack ranges are drawn as spheres in the game editor.
