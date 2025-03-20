@@ -43,13 +43,11 @@ public class MainMenu : MonoBehaviour
     
 }
 
-This script sets up a simple main menu in Unity. It has two methods: Play() and Quit().
+When the player clicks the "Play" button, the game will automatically load the next level or scene. This means the game progresses to the next part based on where the player currently is in the game.
 
-When Play() runs, it loads the next scene in the game's build order. This usually starts the game.
+When the player clicks the "Quit" button, the game will close, and a message will be shown in the background that says, "Player has quit the game." This message is not visible to players but is there for the developer to know that the quit action has occurred during testing.
 
-When Quit() runs, it tries to close the game. If you're testing in the Unity Editor, it won't close, but it will print a message in the console saying the player quit.
 
-These methods are usually linked to UI buttons in the Unity Editor.
 ## Pause Menu ##
 using System.Collections;
 using System.Collections.Generic;
@@ -103,6 +101,16 @@ public class PauseMenu : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex - 1);
     }
 }
+
+When the game starts, the pause menu is hidden from view. This is done by setting the pauseMenu to be inactive.
+
+The script checks if the player presses the "P" key. If the player presses "P" and the game is currently paused, the game will resume. If the game is not paused, the script will pause the game.
+
+When the game is paused, the script makes the pause menu appear on the screen by setting it to active. It also stops the flow of time in the game, freezing everything by setting the Time.timeScale to 0. Additionally, a variable called isPaused is set to true to mark that the game is paused.
+
+When the player decides to resume the game, the script hides the pause menu by setting it to inactive. It then restores the flow of time by setting Time.timeScale back to 1, and it changes the isPaused variable to false to indicate the game is no longer paused.
+
+Finally, when the player presses a button to go to the main menu, the script loads the previous scene in the game, which is done by finding the scene that comes before the current one in the build index.
 
 ## Player ##
 using System.Collections;
@@ -293,6 +301,9 @@ public class PlayerController : MonoBehaviour
         }
     }
 }
+
+The script allows the player to control their character by clicking to move around the game world. When the player clicks on an object, the character will interact with it—if it's an enemy, the character will move towards it and attack when close enough; if it's an item, the character will pick it up. The character has different animations that play depending on whether they are walking, attacking, or idle. While attacking or interacting with an object, the player’s character is marked as "busy," preventing other actions until the current task is completed. The character will always face the direction of movement or the object they are interacting with, ensuring smooth and natural movement throughout the game.
+
 ## Interaction ##
 using System.Collections;
 using System.Collections.Generic;
@@ -320,6 +331,8 @@ public class Interactable : MonoBehaviour
         Destroy(gameObject);
     }
 }
+The Interactable script is used for objects in the game that can be interacted with, like enemies or items. When the game starts, the script checks if the object is an enemy. If it is, it assigns the MyActor property to the Enemy component of the same object. If the object is an item, the player can interact with it by calling the InteractWithItem() function, which destroys the item from the game world.
+
 
 ## Enemy ##
 
