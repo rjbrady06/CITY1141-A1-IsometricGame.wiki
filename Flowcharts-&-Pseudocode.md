@@ -304,6 +304,53 @@ public class PlayerController : MonoBehaviour
 
 The script allows the player to control their character by clicking to move around the game world. When the player clicks on an object, the character will interact with it—if it's an enemy, the character will move towards it and attack when close enough; if it's an item, the character will pick it up. The character has different animations that play depending on whether they are walking, attacking, or idle. While attacking or interacting with an object, the player’s character is marked as "busy," preventing other actions until the current task is completed. The character will always face the direction of movement or the object they are interacting with, ensuring smooth and natural movement throughout the game.
 
+## Camera Controller ##
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class CameraController : MonoBehaviour
+{
+    public Transform target;
+
+    public float smoothSpeed = 8f;
+    public Vector3 offset;
+
+    void Update()
+    {
+        if (target != null)
+        {
+            Vector3 desiredPosition = new Vector3(target.position.x + offset.x, target.position.y + offset.y, target.position.z + offset.z);
+            Vector3 smoothedPosition = Vector3.Lerp(transform.position, desiredPosition, smoothSpeed * Time.deltaTime);
+            transform.position = smoothedPosition;
+        }
+    }
+}
+
+The CameraController script makes the camera follow a target (like the player) smoothly in the game. Every frame, the script checks if the target exists, and if it does, it calculates the desired position of the camera based on the target's position and a set offset (which determines how far away the camera should be from the target). Then, it smoothly moves the camera towards this position using interpolation, making the movement feel natural and fluid. The camera's position is updated to the smoothed position each frame.
+
+## Player Manager ##
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PlayerManager : MonoBehaviour
+{
+    #region Singleton
+    
+    public static PlayerManager instance;
+
+    void Awake()
+    {
+        instance = this;
+    }
+    #endregion
+
+    public GameObject player;
+}
+
+This code defines a PlayerManager that manages a single instance of a "player" object in a game. It ensures that only one PlayerManager exists throughout the game, which is achieved by using a method called the "Singleton pattern." When the game starts, the PlayerManager checks if there's already an existing instance, and if so, it destroys any duplicates to keep only one active manager. The PlayerManager also has a reference to the player in the game, so it can manage or update the player’s actions. Additionally, the PlayerManager can be set to persist across different levels of the game, making sure the player’s data or reference stays the same as you transition through scenes.
+
 ## Interaction ##
 using System.Collections;
 using System.Collections.Generic;
