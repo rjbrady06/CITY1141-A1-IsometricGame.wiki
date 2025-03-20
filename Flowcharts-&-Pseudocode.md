@@ -14,3 +14,17 @@
 
 ## Combat ##
 ![Flowchart (2)](https://github.com/user-attachments/assets/b947b3de-1953-4ddf-a6fc-d06be65599b9)
+
+
+
+# Pseudocode #
+
+## Main Menu ##
+
+## Pause Menu ##
+
+## Player ##
+
+## Interaction ##
+
+## Enemy ##
