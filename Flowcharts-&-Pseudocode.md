@@ -20,7 +20,36 @@
 # Pseudocode #
 
 ## Main Menu ##
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+using TMPro;
+public class MainMenu : MonoBehaviour
+{
 
+    public void Play()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    }
+
+    public void Quit()
+    {
+        Application.Quit();
+        Debug.Log("Player has quit the game");
+    }
+
+    
+}
+
+This script sets up a simple main menu in Unity. It has two methods: Play() and Quit().
+
+When Play() runs, it loads the next scene in the game's build order. This usually starts the game.
+
+When Quit() runs, it tries to close the game. If you're testing in the Unity Editor, it won't close, but it will print a message in the console saying the player quit.
+
+These methods are usually linked to UI buttons in the Unity Editor.
 ## Pause Menu ##
 
 ## Player ##
