@@ -23,4 +23,4 @@ The last Rogue-Like that I have played that has given me a lot of ideas for my g
 
 
 
-These three games are the only Rouge-Like games that I have played and that I have been able to gain some research for in terms of making an isometric game. They all use pretty much the same camera angle with some differences in the rotation, but they also have similar gameplay mechanics except the movement mechanics and combat. The two games that are similar in that sense are Hades and Cult of the Lamb.
+These three games are the only Rogue-Like games that I have played and that I have been able to gain some research for in terms of making an isometric game. They all use pretty much the same camera angle with some differences in the rotation, but they also have similar gameplay mechanics except the movement mechanics and combat. The two games that are similar in that sense are Hades and Cult of the Lamb.
